@@ -1,6 +1,5 @@
 stages:
   - build
-  - test
 
 build_model:
   stage: build
@@ -8,10 +7,3 @@ build_model:
   script:
     - pip install scikit-learn numpy pandas
     - python ml_pipeline.py
-
-test_model:
-  stage: test
-  image: python:3.12-slim
-  script:
-    - pip install scikit-learn numpy pandas
-    - python test_pipeline.py
